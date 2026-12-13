@@ -108,6 +108,7 @@ export default function About() {
 
           <div className="font-news text-[0.9rem] leading-[1.75] text-ink/90 md:text-[0.82rem] [&>p]:mb-4 [&>p]:text-left md:[&>p]:text-justify [&>p]:hyphens-auto">
             <p className="first-letter:float-left first-letter:mr-2 first-letter:mt-1 first-letter:font-headline first-letter:text-6xl first-letter:font-black first-letter:leading-[0.8] first-letter:text-rust">
+              Kami dari kelompok 1 sosiologi pariwisata melakukan sebuah penelitian di daerah Taman Hutan Raya Djuanda.
               Taman Hutan Raya Ir. H. Djuanda, yang akrab disebut Tahura Djuanda, membentang dari
               kawasan Dago Pakar di Kota Bandung hingga Maribaya di Lembang. Hutan pegunungan
               seluas sekitar 590 hektar ini berada di ketinggian 770 hingga 1.330 meter di atas
